@@ -42,3 +42,7 @@ build/
 ###Lib js###
 frontend/node_modules
 frontend/dist/
+
+### spring profile locaux
+**/src/main/resources/application-*.properties
+!**/src/main/resources/application-mysql.properties.example
